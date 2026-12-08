@@ -1,0 +1,37 @@
+body {
+  color: #222222;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.report {
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.summary-card {
+  color: #1a3a6b;
+  background-color: #ffffff;
+  border: 1px solid #999999;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+.result-list {
+  margin: 10px 0;
+  padding: 0;
+}
+
+.result-item {
+  color: #222222;
+  background-color: #e8f0fe;
+  border: 1px solid #5577aa;
+  padding: 8px 12px;
+  margin: 6px 0;
+}
+
+.result-name {
+  color: #aa3300;
+  font-weight: bold;
+}
