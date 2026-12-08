@@ -1,0 +1,47 @@
+body {
+  color: #222222;
+  background-color: #f2f2f2;
+  margin: 20px;
+  padding: 10px;
+}
+
+.card {
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #999999;
+  padding: 15px;
+  margin-bottom: 30px;
+}
+
+.service-box {
+  background-color: #e8f0fe;
+  border: 1px solid #5577aa;
+  padding: 15px;
+  margin: 0;
+}
+
+.program {
+  background-color: #fff3cd;
+  border: 1px solid #cc9900;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.error {
+  color: #aa0000;
+  border: 1px solid #aa0000;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.result {
+  background-color: #ffffff;
+  border: 1px solid #5577aa;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+h1 {
+  color: #1a3a6b;
+  margin: 0 0 10px 0;
+}
